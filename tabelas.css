@@ -1,0 +1,37 @@
+td, th{
+    border: 1px solid gray;
+}
+
+
+table {
+    border-collapse: collapse;
+}
+
+.compras{
+    width: 50%;
+}
+.compras tr:nth-child(even){
+    background-color: lightgrey;
+}
+.compras tr:nth-child(odd){
+    background-color: rgba(245, 245, 245, 0.808);
+}
+
+.preco{
+    text-align: right;
+}
+td{
+    text-align: center;
+}
+
+.zebrada{
+    width: 50%;
+}
+
+.zebrada tr:nth-child(even) {
+    background-color: lightgray;
+}
+
+.zebrada tr:nth-child(odd) {
+    background-color: #dddddd4f;
+}
